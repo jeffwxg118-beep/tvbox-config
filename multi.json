@@ -23,6 +23,10 @@
     {
       "name": "06 qist 367",
       "url": "https://raw.githubusercontent.com/qist/tvbox/master/367.json"
+    },
+    {
+      "name": "07 饭太硬 fty",
+      "url": "https://raw.githubusercontent.com/qist/tvbox/master/fty.json"
     }
   ]
 }
