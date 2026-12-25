@@ -7,6 +7,22 @@
     {
       "name": "02 qist 0821",
       "url": "https://raw.githubusercontent.com/qist/tvbox/master/0821.json"
+    },
+    {
+      "name": "03 qist js",
+      "url": "https://raw.githubusercontent.com/qist/tvbox/master/js.json"
+    },
+    {
+      "name": "04 qist jsm",
+      "url": "https://raw.githubusercontent.com/qist/tvbox/master/jsm.json"
+    },
+    {
+      "name": "05 qist XYQ",
+      "url": "https://raw.githubusercontent.com/qist/tvbox/master/XYQ.json"
+    },
+    {
+      "name": "06 qist 367",
+      "url": "https://raw.githubusercontent.com/qist/tvbox/master/367.json"
     }
   ]
 }
