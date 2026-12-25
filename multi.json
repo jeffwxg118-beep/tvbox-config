@@ -1,0 +1,12 @@
+{
+  "urls": [
+    {
+      "name": "01 自动更新主配置",
+      "url": "https://raw.githubusercontent.com/jeffwxg118-beep/tvbox-config/main/tvbox.json"
+    },
+    {
+      "name": "02 qist 0821",
+      "url": "https://raw.githubusercontent.com/qist/tvbox/master/0821.json"
+    }
+  ]
+}

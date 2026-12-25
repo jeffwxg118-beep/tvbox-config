@@ -14,6 +14,13 @@
       "url": "https://raw.githubusercontent.com/xiangcaiee/TVBoxjiekou/main/tvbox.json",
       "priority": 20,
       "enabled": true
+    },
+    {
+      "id": "backup2",
+      "name": "qist 0821",
+      "url": "https://raw.githubusercontent.com/qist/tvbox/master/0821.json",
+      "priority": 30,
+      "enabled": true
     }
   ]
 }
